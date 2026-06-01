@@ -1,0 +1,263 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    display:flex;
+    background:#f5f7fb;
+    min-height:100vh;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+    width:300px;
+    background:#fff;
+    border-right:1px solid #e5e7eb;
+    padding:25px 15px;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    margin-bottom:40px;
+}
+
+.logo-box{
+    width:50px;
+    height:50px;
+    background:#6c4cff;
+    color:white;
+    border-radius:14px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:24px;
+    font-weight:bold;
+}
+
+.logo h2{
+    font-size:18px;
+    color:#111827;
+}
+
+.logo span{
+    color:#6c4cff;
+}
+
+.logo p{
+    color:#94a3b8;
+    font-size:13px;
+    margin-top:4px;
+}
+
+.sidebar ul{
+    list-style:none;
+}
+
+.sidebar li{
+    padding:16px 18px;
+    border-radius:14px;
+    margin-bottom:12px;
+    cursor:pointer;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    color:#64748b;
+    font-size:17px;
+    transition:0.3s;
+}
+
+.sidebar li:hover{
+    background:#eef2ff;
+    color:#4f46e5;
+}
+
+.active{
+    background:#eef2ff;
+    color:#4f46e5 !important;
+    font-weight:600;
+}
+
+.badge{
+    background:#ef4444;
+    color:white;
+    padding:4px 10px;
+    border-radius:20px;
+    font-size:11px;
+}
+
+.count{
+    width:28px;
+    height:28px;
+    background:#ef4444;
+    color:white;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:12px;
+}
+
+/* MAIN AREA */
+
+.main{
+    flex:1;
+}
+
+/* TOP BAR */
+
+.topbar{
+    background:white;
+    padding:30px 40px;
+    border-bottom:1px solid #e5e7eb;
+}
+
+.topbar h1{
+    font-size:48px;
+    color:#111827;
+    margin-bottom:10px;
+}
+
+.topbar p{
+    font-size:20px;
+    color:#64748b;
+}
+
+/* CONTENT */
+
+.dashboard-content,
+.page{
+    padding:30px;
+}
+
+/* CARDS */
+
+.cards{
+    display:flex;
+    gap:25px;
+    margin-bottom:30px;
+}
+
+.card{
+    width:280px;
+    border-radius:18px;
+    padding:30px;
+    color:white;
+}
+
+.card h2{
+    font-size:48px;
+    margin-bottom:10px;
+}
+
+.card p{
+    font-size:20px;
+}
+
+.risk{
+    background:#ef4444;
+}
+
+.attention{
+    background:#f59e0b;
+}
+
+.track{
+    background:#22c55e;
+}
+
+/* TABLE */
+
+.table-box{
+    background:white;
+    padding:25px;
+    border-radius:18px;
+    box-shadow:0 2px 12px rgba(0,0,0,0.05);
+}
+
+.table-box h3{
+    margin-bottom:20px;
+    font-size:26px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th{
+    text-align:left;
+    padding:18px;
+    border-bottom:2px solid #e5e7eb;
+    font-size:18px;
+}
+
+td{
+    padding:18px;
+    border-bottom:1px solid #e5e7eb;
+    font-size:17px;
+}
+
+.red-text{
+    color:#ef4444;
+    font-weight:bold;
+}
+
+.yellow-text{
+    color:#f59e0b;
+    font-weight:bold;
+}
+
+.green-text{
+    color:#22c55e;
+    font-weight:bold;
+}
+
+/* SECTIONS */
+
+.hidden{
+    display:none;
+}
+
+.box{
+    background:white;
+    padding:25px;
+    border-radius:18px;
+    margin-top:20px;
+    box-shadow:0 2px 12px rgba(0,0,0,0.05);
+}
+
+.box h3{
+    margin-bottom:15px;
+}
+
+/* FORM */
+
+input{
+    width:350px;
+    padding:14px;
+    border:1px solid #d1d5db;
+    border-radius:10px;
+    margin-bottom:15px;
+    display:block;
+    font-size:16px;
+}
+
+button{
+    background:#6c4cff;
+    color:white;
+    border:none;
+    border-radius:10px;
+    padding:12px 24px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#5740e8;
+}

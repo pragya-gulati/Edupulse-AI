@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EduPulse AI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+
+    <div class="logo">
+        <div class="logo-box">E</div>
+
+        <div>
+            <h2>EduPulse <span>AI</span></h2>
+            <p>Teacher Portal</p>
+        </div>
+    </div>
+
+    <ul>
+        <li onclick="showPage('dashboard')" class="active">📊 Dashboard</li>
+        <li onclick="showPage('students')">👥 Students</li>
+        <li onclick="showPage('assessments')">📝 Assessments</li>
+        <li onclick="showPage('analytics')">📈 Learning Analytics</li>
+        <li onclick="showPage('risk')">⚠️ Risk Monitor</li>
+        <li onclick="showPage('recommendations')">🤖 Recommendations</li>
+        <li onclick="showPage('reports')">📋 Parent Reports</li>
+        <li onclick="showPage('settings')">⚙️ Settings</li>
+    </ul>
+
+</div>
+
+<div class="main">
+
+    <!-- DASHBOARD -->
+    <div id="dashboard" class="page">
+
+        <div class="topbar">
+            <h1>Good morning, Priya 👋</h1>
+            <p>Here's what needs your attention today</p>
+        </div>
+
+        <div class="cards">
+
+            <div class="card risk">
+                <h2>5</h2>
+                <p>Students At Risk</p>
+            </div>
+
+            <div class="card attention">
+                <h2>3</h2>
+                <p>Need Attention</p>
+            </div>
+
+            <div class="card track">
+                <h2>12</h2>
+                <p>On Track</p>
+            </div>
+
+        </div>
+
+        <div class="table-box">
+
+            <h3>Recent Students</h3>
+
+            <table>
+
+                <tr>
+                    <th>Name</th>
+                    <th>Score</th>
+                    <th>Status</th>
+                </tr>
+
+                <tr>
+                    <td>Rahul</td>
+                    <td>35%</td>
+                    <td class="red-text">High Risk</td>
+                </tr>
+
+                <tr>
+                    <td>Priya</td>
+                    <td>58%</td>
+                    <td class="yellow-text">Attention</td>
+                </tr>
+
+                <tr>
+                    <td>Aman</td>
+                    <td>85%</td>
+                    <td class="green-text">On Track</td>
+                </tr>
+
+            </table>
+
+        </div>
+
+    </div>
+
+    <!-- STUDENTS -->
+    <div id="students" class="page hidden">
+        <h1>Students</h1>
+
+        <div class="box">
+            <h3>Add Student</h3>
+
+            <input type="text" placeholder="Student Name">
+            <input type="number" placeholder="Score">
+            <button>Add Student</button>
+        </div>
+    </div>
+
+    <!-- ASSESSMENTS -->
+    <div id="assessments" class="page hidden">
+        <h1>Assessments</h1>
+
+        <div class="box">
+            <p>Math Quiz - Grade 6</p>
+            <p>Science Test - Grade 7</p>
+        </div>
+    </div>
+
+    <!-- ANALYTICS -->
+    <div id="analytics" class="page hidden">
+        <h1>Learning Analytics</h1>
+
+        <div class="box">
+            <h2>72%</h2>
+            <p>Class Average Score</p>
+        </div>
+    </div>
+
+    <!-- RISK -->
+    <div id="risk" class="page hidden">
+        <h1>Risk Monitor</h1>
+
+        <div class="box">
+            <p>🔴 Rahul - High Risk</p>
+            <p>🟡 Priya - Medium Risk</p>
+            <p>🟢 Aman - Low Risk</p>
+        </div>
+    </div>
+
+    <!-- RECOMMENDATIONS -->
+    <div id="recommendations" class="page hidden">
+        <h1>AI Recommendations</h1>
+
+        <div class="box">
+            <p>Rahul needs extra Math practice.</p>
+            <p>Parent meeting recommended.</p>
+        </div>
+    </div>
+
+    <!-- REPORTS -->
+    <div id="reports" class="page hidden">
+        <h1>Parent Reports</h1>
+
+        <div class="box">
+            <p>Generate monthly parent reports.</p>
+        </div>
+    </div>
+
+    <!-- SETTINGS -->
+    <div id="settings" class="page hidden">
+        <h1>Settings</h1>
+
+        <div class="box">
+            <p>Language: English</p>
+            <p>Theme: Light</p>
+        </div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
